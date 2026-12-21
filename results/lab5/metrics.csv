@@ -1,0 +1,6 @@
+metric,value
+cutoff_bins,46.08
+fft_rows,576
+fft_cols,576
+roundtrip_max_error,7.82013e-05
+complement_max_error,9.15527e-05

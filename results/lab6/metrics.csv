@@ -1,0 +1,7 @@
+degradation,stage,psnr_db,mse
+gaussian,blurred,15.7374,1735.16
+gaussian,noisy,15.7272,1739.26
+gaussian,wiener,24.9694,207.079
+motion,blurred,15.8353,1696.5
+motion,noisy,15.8254,1700.36
+motion,wiener,22.9958,326.211

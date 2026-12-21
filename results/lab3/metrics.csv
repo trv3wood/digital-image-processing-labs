@@ -1,0 +1,7 @@
+noise,method,psnr_db,mse
+gaussian,noisy,22.2149,390.474
+gaussian,median,29.3514,75.498
+gaussian,trimmed,27.8185,107.457
+salt_pepper,noisy,18.3001,961.76
+salt_pepper,median,31.7687,43.2727
+salt_pepper,trimmed,28.6542,88.6453

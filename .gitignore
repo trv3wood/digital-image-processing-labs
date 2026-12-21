@@ -1,0 +1,5 @@
+/build/
+/data/
+/attachments/
+__pycache__/
+*.yml.gz
