@@ -9,11 +9,13 @@
 ```bash
 sudo apt install -y libopencv-dev cmake build-essential
 python3 scripts/extract_images.py   # 解压课程图集到 data/
-cmake -S . -B build
+cmake -S . -B build -DCMAKE_EXPORT_COMPILE_COMMANDS=ON   # 同时生成 compile_commands.json 供 clangd 使用
 cmake --build build -j2
 ctest --test-dir build --output-on-failure
 ./build/image_labs
 ```
+
+编辑器补全使用 clangd：`compile_commands.json` 生成于 `build/`，仓库根目录的 `.clangd` 已指向该目录。
 
 在项目根目录运行。默认使用课程图集 `data/4.2.07.tiff`，规定化参考图为 `data/lena512.BMP`，实验七人脸图为 `data/4.2.04.tiff`。默认依次运行实验一至七。
 

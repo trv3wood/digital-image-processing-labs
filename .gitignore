@@ -3,3 +3,4 @@
 /attachments/
 __pycache__/
 *.yml.gz
+/compile_commands.json
