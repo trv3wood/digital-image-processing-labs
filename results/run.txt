@@ -2,5 +2,5 @@ OpenCV=4.10.0
 input="/home/zys/Project/graphic/data/4.2.07.tiff"
 reference="/home/zys/Project/graphic/data/lena512.BMP"
 size=512x512
-lab=7
+lab=0
 seed=2026
